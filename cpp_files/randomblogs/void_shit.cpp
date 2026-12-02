@@ -1,6 +1,8 @@
 #include <iostream>
 
-void increase(void *data, int psize) {
+void increase(
+    void *data,
+    int psize) { // use of void pointers increases the versatility of the code.
   if (psize == sizeof(char)) {
     char *pchar;
     pchar = (char *)data;
@@ -11,6 +13,10 @@ void increase(void *data, int psize) {
     ++(*pint);
   }
 }
+
+auto addition(int a, int b) -> int { return a + b; }
+
+auto subtraction(int a, int b) -> int { return a - b; }
 
 auto main() -> int {
   char ch = 'a';
