@@ -1,13 +1,17 @@
 // well how to deal with Box:: shit ? it disgustingly comperrs every move !
-// DrumRoll REFERENCES........
+// DrumRoll entry of REFERENCES........
 //
 fn main() {
-    let s1 = String::from("lavadalo");
-    let s2 = String::from("jeevitham");
-    greet(&s1, &s2);
-    println!("{} , {} are intact....", s1, s2);
+    let m1 = String::from("lavadalo");
+    let m2 = String::from("jeevitham");
+    greet(&m1, &m2);
+    println!("{} , {} are intact....", m1, m2);
+
+    let mut x = Box::new(1);
+    *x += 1;
+    println!("Value of x : {x}");
 }
 
-fn greet(m1: &String, m2: &String) {
-    println!("{} {} !", m1, m2);
+fn greet(s1: &String, s2: &String) {
+    println!("{} {} !", *s1, *s2);
 }

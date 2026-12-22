@@ -4,3 +4,10 @@ b
 hello
 dave
 DAVE
+less is a pager
+less is more
+piping is awesome
+man is for men
+type is most useful cmd, yes it is
+help is manual page of bash, kinda
+extension doesnt matter
