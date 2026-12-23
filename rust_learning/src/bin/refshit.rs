@@ -1,17 +1,19 @@
 // well how to deal with Box:: shit ? it disgustingly comperrs every move !
-// DrumRoll entry of REFERENCES........
+// DrumRoll REFERENCES........
 //
 fn main() {
-    let m1 = String::from("lavadalo");
-    let m2 = String::from("jeevitham");
-    greet(&m1, &m2);
-    println!("{} , {} are intact....", m1, m2);
+    let s1 = String::from("lavadalo");
+    let s2 = String::from("jeevitham");
+    greet(&s1, &s2);
+    println!("{} , {} are intact....", s1, s2);
 
-    let mut x = Box::new(1);
-    *x += 1;
-    println!("Value of x : {x}");
+    // dereferences happen automatically mate.
+    let x = Box::new(-1);
+    let x_abs_1 = i32::abs(*x); // explicit
+    let x_abs_2 = x.abs();
+    assert_eq!(x_abs_1, x_abs_2);
 }
 
-fn greet(s1: &String, s2: &String) {
-    println!("{} {} !", *s1, *s2);
+fn greet(m1: &String, m2: &String) {
+    println!("{} {} !", m1, m2);
 }
